@@ -1,3 +1,1 @@
-cf.blogluo.eu.org:443#CF-MOBILE-0LOSS-68ms
-aaa.cloudflare.182682.xyz:443#CF-MOBILE-0LOSS-184ms
-a.cloudflare.182682.xyz:443#CF-MOBILE-0LOSS-147ms
+m.cloudflare.182682.xyz:443#CF-MOBILE-0LOSS-64ms
