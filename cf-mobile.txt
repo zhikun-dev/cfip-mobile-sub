@@ -1,1 +1,2 @@
-m.cloudflare.182682.xyz:443#CF-MOBILE-0LOSS-64ms
+cf.blogluo.eu.org:443#CF-MOBILE-0LOSS-64ms
+a.cloudflare.182682.xyz:443#CF-MOBILE-0LOSS-180ms
