@@ -1,4 +1,2 @@
-test.cloudflare.182682.xyz:443#CF-MOBILE-0LOSS-68ms
-a.cloudflare.182682.xyz:443#CF-MOBILE-0LOSS-60ms
-m.cloudflare.182682.xyz:443#CF-MOBILE-0LOSS-60ms
-test2.509666.xyz:443#CF-MOBILE-0LOSS-58ms
+cdn.cnno.de:443#CF-MOBILE-0LOSS-34ms
+aaa.cloudflare.182682.xyz:443#CF-MOBILE-0LOSS-35ms
