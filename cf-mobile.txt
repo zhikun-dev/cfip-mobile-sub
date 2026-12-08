@@ -1,4 +1,6 @@
-example.cf.107211.xyz:443#CF-MOBILE-0LOSS-61ms
-www.swowd.com:443#CF-MOBILE-0LOSS-37ms
-cf-ip-site.vov.moe:443#CF-MOBILE-0LOSS-62ms
-test.cloudflare.182682.xyz:443#CF-MOBILE-0LOSS-80ms
+example.cf.107211.xyz:443#CF-MOBILE-0LOSS-51ms
+cf-ip-site.vov.moe:443#CF-MOBILE-0LOSS-50ms
+aaa.cloudflare.182682.xyz:443#CF-MOBILE-0LOSS-51ms
+test2.509666.xyz:443#CF-MOBILE-0LOSS-51ms
+cdn.cnno.de:443#CF-MOBILE-0LOSS-35ms
+m.cloudflare.182682.xyz:443#CF-MOBILE-0LOSS-35ms
