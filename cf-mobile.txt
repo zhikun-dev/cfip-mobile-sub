@@ -1,3 +1,8 @@
-cf.blogluo.eu.org:443#CF-MOBILE-0LOSS-35ms
-m.cloudflare.182682.xyz:443#CF-MOBILE-0LOSS-35ms
-stores.staples.com:443#CF-MOBILE-0LOSS-49ms
+cf-ip-site.vov.moe:443#CF-MOBILE-0LOSS-54ms
+cf.blogluo.eu.org:443#CF-MOBILE-0LOSS-48ms
+a.cloudflare.182682.xyz:443#CF-MOBILE-0LOSS-54ms
+test.cloudflare.182682.xyz:443#CF-MOBILE-0LOSS-36ms
+aaa.cloudflare.182682.xyz:443#CF-MOBILE-0LOSS-38ms
+chinatelecom.youxuan.zmxf.cc.cd:443#CF-MOBILE-0LOSS-189ms
+css.cloudflare.182682.xyz:443#CF-MOBILE-0LOSS-37ms
+stores.staples.com:443#CF-MOBILE-0LOSS-59ms
