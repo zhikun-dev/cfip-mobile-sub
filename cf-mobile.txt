@@ -1,1 +1,2 @@
-cdn.cnno.de:443#CF-MOBILE-0LOSS-37ms
+www.swowd.com:443#CF-MOBILE-0LOSS-36ms
+css.cloudflare.182682.xyz:443#CF-MOBILE-0LOSS-64ms
