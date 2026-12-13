@@ -1,2 +1,5 @@
-www.swowd.com:443#CF-MOBILE-0LOSS-36ms
-css.cloudflare.182682.xyz:443#CF-MOBILE-0LOSS-64ms
+cf.blogluo.eu.org:443#CF-MOBILE-0LOSS-41ms
+cdn.cnno.de:443#CF-MOBILE-0LOSS-73ms
+stores.staples.com:443#CF-MOBILE-0LOSS-52ms
+test.cloudflare.182682.xyz:443#CF-MOBILE-0LOSS-36ms
+aaa.cloudflare.182682.xyz:443#CF-MOBILE-0LOSS-37ms
