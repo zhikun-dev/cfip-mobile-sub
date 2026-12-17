@@ -1,3 +1,4 @@
 aaa.cloudflare.182682.xyz:443#CF-MOBILE-0LOSS-37ms
-cf2.996616.xyz:443#CF-MOBILE-0LOSS-69ms
-cfyx.6661023.xyz:443#CF-MOBILE-0LOSS-45ms
+css.cloudflare.182682.xyz:443#CF-MOBILE-0LOSS-44ms
+cf-ip-site.vov.moe:443#CF-MOBILE-0LOSS-47ms
+cf.1o.ee:443#CF-MOBILE-0LOSS-51ms
