@@ -1,3 +1,4 @@
-test.cloudflare.182682.xyz:443#CF-MOBILE-0LOSS-35ms
-aaa.cloudflare.182682.xyz:443#CF-MOBILE-0LOSS-40ms
-example.cf.107211.xyz:443#CF-MOBILE-0LOSS-50ms
+cf.blogluo.eu.org:443#CF-MOBILE-0LOSS-65ms
+css.cloudflare.182682.xyz:443#CF-MOBILE-0LOSS-38ms
+cf.duun.eu.cc:443#CF-MOBILE-0LOSS-189ms
+cdn.cnno.de:443#CF-MOBILE-0LOSS-36ms
