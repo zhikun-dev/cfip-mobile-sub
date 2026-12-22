@@ -1,2 +1,4 @@
-open-ds-cloudflare.1906.cc.cd:443#CF-MOBILE-0LOSS-37ms
-chinatelecom.youxuan.zmxf.cc.cd:443#CF-MOBILE-0LOSS-189ms
+css.cloudflare.182682.xyz:443#CF-MOBILE-0LOSS-39ms
+m.cloudflare.182682.xyz:443#CF-MOBILE-0LOSS-53ms
+test.cloudflare.182682.xyz:443#CF-MOBILE-0LOSS-78ms
+cf-site.1o.ee:443#CF-MOBILE-0LOSS-43ms
