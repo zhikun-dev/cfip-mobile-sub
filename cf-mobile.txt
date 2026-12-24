@@ -1,7 +1,6 @@
-m.cloudflare.182682.xyz:443#CF-MOBILE-0LOSS-36ms
-test.cloudflare.182682.xyz:443#CF-MOBILE-0LOSS-95ms
-cf.blogluo.eu.org:443#CF-MOBILE-0LOSS-50ms
-cdn.cnno.de:443#CF-MOBILE-0LOSS-68ms
-cf-node.1o.ee:443#CF-MOBILE-0LOSS-36ms
-cloudflare.cdn.sjzhk.top:443#CF-MOBILE-0LOSS-204ms
+test.cloudflare.182682.xyz:443#CF-MOBILE-0LOSS-36ms
+aaa.cloudflare.182682.xyz:443#CF-MOBILE-0LOSS-36ms
+www.swowd.com:443#CF-MOBILE-0LOSS-36ms
+cf.1o.ee:443#CF-MOBILE-0LOSS-100ms
+cdn.cnno.de:443#CF-MOBILE-0LOSS-36ms
 cf-site.1o.ee:443#CF-MOBILE-0LOSS-41ms
