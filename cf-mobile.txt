@@ -1,1 +1,2 @@
-chinatelecom.youxuan.zmxf.cc.cd:443#CF-MOBILE-0LOSS-190ms
+test.cloudflare.182682.xyz:443#CF-MOBILE-0LOSS-108ms
+cf.blogluo.eu.org:443#CF-MOBILE-0LOSS-79ms
