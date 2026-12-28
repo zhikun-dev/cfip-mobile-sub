@@ -1,2 +1,9 @@
-css.cloudflare.182682.xyz:443#CF-MOBILE-0LOSS-50ms
-cf-node.1o.ee:443#CF-MOBILE-0LOSS-35ms
+m.cloudflare.182682.xyz:443#CF-MOBILE-0LOSS-36ms
+cf.blogluo.eu.org:443#CF-MOBILE-0LOSS-139ms
+cf.1o.ee:443#CF-MOBILE-0LOSS-36ms
+test2.509666.xyz:443#CF-MOBILE-0LOSS-86ms
+cdn.2158.cc:443#CF-MOBILE-0LOSS-36ms
+cf-ip-site.vov.moe:443#CF-MOBILE-0LOSS-75ms
+stores.staples.com:443#CF-MOBILE-0LOSS-50ms
+cdn.cnno.de:443#CF-MOBILE-0LOSS-37ms
+cf.duun.eu.cc:443#CF-MOBILE-0LOSS-189ms
