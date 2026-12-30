@@ -1,3 +1,4 @@
-test.cloudflare.182682.xyz:443#CF-MOBILE-0LOSS-103ms
-cf-cname.xingpingcn.top:443#CF-MOBILE-0LOSS-147ms
-cf.cloudflare.182682.xyz:443#CF-MOBILE-0LOSS-35ms
+cf.cloudflare.182682.xyz:443#CF-MOBILE-0LOSS-38ms
+cdn.cnno.de:443#CF-MOBILE-0LOSS-47ms
+idc.urkeji.com:443#CF-MOBILE-0LOSS-45ms
+cf-ip-site.vov.moe:443#CF-MOBILE-0LOSS-63ms
