@@ -1,3 +1,7 @@
-test.cloudflare.182682.xyz:443#CF-MOBILE-0LOSS-39ms
-a.cloudflare.182682.xyz:443#CF-MOBILE-0LOSS-47ms
-cf.1o.ee:443#CF-MOBILE-0LOSS-44ms
+css.cloudflare.182682.xyz:443#CF-MOBILE-0LOSS-38ms
+m.cloudflare.182682.xyz:443#CF-MOBILE-0LOSS-109ms
+test.cloudflare.182682.xyz:443#CF-MOBILE-0LOSS-132ms
+chinatelecom.youxuan.zmxf.cc.cd:443#CF-MOBILE-0LOSS-189ms
+cf-site.1o.ee:443#CF-MOBILE-0LOSS-37ms
+www.swowd.com:443#CF-MOBILE-0LOSS-124ms
+cdn.cnno.de:443#CF-MOBILE-0LOSS-39ms
